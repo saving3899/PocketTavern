@@ -68,5 +68,3 @@ SillyTavern 1.19.1에서 확인했습니다.
 - **Custom CSS에서 쓸 수 있는 클래스**: 테마 모드(`body.tk-theme-light` 등), 메뉴 형태(`body.tk-layout-sidebar`, `body.tk-layout-hamburger`, `body.tk-layout-overlay`), 켜 둔 기능에 따라 body에 클래스가 붙습니다. 전체 목록과 지금 붙어 있는 클래스는 설정 › 테마 › 직접 꾸미기에서 볼 수 있습니다. 포켓태번이 만든 요소와 클래스는 모두 `tk-`로 시작합니다.
 - **다른 확장**: 포켓태번의 사이드바·햄버거에서 WorldInfo Info, Char Switch가 깨지던 곳은 고쳐 두었습니다. 전개지시(Direction Manager), 이벤트 테이블(st-memory-enhancement)은 깨지는 곳이 없었습니다. 네 확장 모두 각 확장이 만드는 요소와 CSS를 재현해 확인했고, 실제로 함께 설치해 본 것은 아닙니다.
 - **확인하지 못한 환경**: iOS Safari 실기기(화면 배치, 알림과 입력 팝업의 복사·붙여넣기), 실제로 홈 화면에 추가했을 때의 이름·아이콘은 직접 확인하지 못했습니다. 문제가 있으면 알려 주세요.
-
-작성자: Saving3899
