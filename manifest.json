@@ -1,0 +1,11 @@
+{
+    "display_name": "포켓태번",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Saving3899",
+    "version": "1.0.0",
+    "homePage": "https://github.com/saving3899/PocketTavern"
+}
